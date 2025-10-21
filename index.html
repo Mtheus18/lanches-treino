@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanches Delícia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo-area">
+      <img src="img/lanchefeliz.jpg" alt="Logo Lanches Delícia" class="logo">
+      <h1 class="titulo-logo">Lanches Delícia - Os melhores lanches da cidade!</h1>
+    </div>
+
+
+    <nav>
+      <a href="#home" class="home-logo">Home</a>
+      <a href="#cardapio" class="favorite">Cardápio Favoritos</a>
+      <a href="#contato" class="contato-logo">Contato</a>
+    </nav>
+  </header>
+
+
+
+  
+<div class="container">
+        <h1 class="carousel-title">🍔 Nossos Melhores Lanches 🍔</h1>
+
+        <div class="carousel-wrapper">
+            <div class="carousel-container">
+                <!-- Slides -->
+                <div class="carousel-slide active">
+                    <img src="img/carousel_img_1.jpg" alt="Hambúrguer Retrô Delicioso">
+                    <div class="slide-info">
+                        <h3>Hambúrguer Clássico</h3>
+                        <p>Nosso hambúrguer artesanal com ingredientes frescos e molho especial</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="img/carousel_img_2.jpg" alt="Combo Retrô">
+                    <div class="slide-info">
+                        <h3>Combo Especial</h3>
+                        <p>Hambúrguer suculento com batata frita crocante e bebida gelada</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="img/carousel_img_3.jpg" alt="Lanche Gourmet">
+                    <div class="slide-info">
+                        <h3>Lanche Gourmet</h3>
+                        <p>Pão tostado, carne premium e acompanhamentos selecionados</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="img/carousel_img_4.jpg" alt="Festa de Sabores">
+                    <div class="slide-info">
+                        <h3>Festa de Sabores</h3>
+                        <p>Variedade de lanches para compartilhar com amigos e família</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="img/carousel_img_5.jpg" alt="Lanchonete Retrô">
+                    <div class="slide-info">
+                        <h3>Experiência Retrô</h3>
+                        <p>Ambiente acolhedor e comida caseira que traz nostalgia e sabor</p>
+                    </div>
+                </div>
+
+                <!-- Setas de navegação -->
+                <button class="carousel-arrow prev" onclick="previousSlide()">❮</button>
+                <button class="carousel-arrow next" onclick="nextSlide()">❯</button>
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" onclick="goToSlide(0)"></span>
+                    <span class="indicator" onclick="goToSlide(1)"></span>
+                    <span class="indicator" onclick="goToSlide(2)"></span>
+                    <span class="indicator" onclick="goToSlide(3)"></span>
+                    <span class="indicator" onclick="goToSlide(4)"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controles -->
+        <div class="carousel-controls">
+            <button class="control-btn active" id="playBtn" onclick="toggleAutoPlay()">▶ Iniciar Automático</button>
+            <button class="control-btn" id="pauseBtn" onclick="stopAutoPlay()">⏸ Pausar</button>
+            <button class="control-btn" onclick="resetCarousel()">🔄 Reiniciar</button>
+        </div>
+    </div>
+
+  
+<section id="home">
+  <h1 class="titulo-tradicao">
+    🍔 Nossa Tradição de Sabor e Qualidade
+  </h1>  
+
+  <p class="container-paragrafo">
+    Há mais de uma década, o Lanches Delícia é sinônimo de sabor, carinho e tradição. Tudo começou com uma pequena lanchonete de família, movida pela paixão em preparar lanches artesanais com ingredientes frescos e selecionados. Desde então, crescemos, mas sem perder o principal tempero do nosso sucesso: o amor pelo que fazemos.<br>
+    Cada lanche que sai da nossa cozinha carrega uma história — a da dedicação de quem acorda cedo para garantir o pão quentinho, o hambúrguer suculento e o molho especial preparado na hora. É essa atenção aos detalhes que faz com que cada mordida seja uma experiência única.<br>
+    No Lanches Delícia, acreditamos que comer bem é mais do que saciar a fome: é reviver momentos, criar memórias e compartilhar alegria com quem você gosta. Por isso, seguimos firmes em nossa missão de manter viva a tradição de oferecer os melhores lanches da cidade, sempre com aquele sabor caseiro que conquista gerações.
+  </p>
+
+  <p></p>
+</section>
+<section id="cardapio"> ... </section>
+<section id="contato"> ... </section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
